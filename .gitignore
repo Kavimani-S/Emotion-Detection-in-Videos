@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+output_frames/
+*.mp4
+!sample*.mp4
+.DS_Store
